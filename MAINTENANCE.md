@@ -1,6 +1,6 @@
 # 银幕手记维护说明
 
-本次迁移的内容基线为原 Pagey 四行四列版，地址为 https://rock-cypress-beacon.pagey.site/ 。首次 GitHub Pages 部署后，请在本文件补记正式网址、仓库地址、发布分支和发布目录。后续更新使用同一仓库和发布源，以保持已发布网址。
+本次迁移的内容基线为原 Pagey 四行四列版，地址为 https://rock-cypress-beacon.pagey.site/ 。正式网址为 https://nnnnailongggg.github.io/movie-list/ ，源码位于 https://github.com/nnnnailongggg/movie-list ，发布源为 main 分支的根目录。后续更新使用同一仓库和发布源，以保持已发布网址。
 
 ## 更新、验收与回滚
 
